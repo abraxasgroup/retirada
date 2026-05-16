@@ -1,0 +1,8 @@
+{
+  "name": "Retirada",
+  "description": "Una experiencia hero disruptiva que transita desde la soledad tecnológica del espacio hasta la calidez de la vida familiar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
